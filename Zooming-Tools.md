@@ -23,7 +23,7 @@ OpenSeadragon unterstützt mehrere Image-Serving-Protokolle wie :
 * [TMS (Tiled Map Service)](http://openseadragon.github.io/examples/tilesource-tms/)
 * [Zoomify](http://openseadragon.github.io/examples/tilesource-zoomify/)
 * [Custom Tile Sources](http://openseadragon.github.io/examples/tilesource-custom/)
-* [Simple Image](http://openseadragon.github.io/examples/tilesource-image/) (In diesem Fall sollten Sie eine Pyramide bauen.)
+* [Simple Image](http://openseadragon.github.io/examples/tilesource-image/)
 ### Features:
 OpenSeadragon bietet viele optionale Oberflächenelemente, die einfach über einfache Konfigurationseinstellungen aktiviert werden können. Darüber hinaus möchte OpenSeadragon es Ihnen ermöglichen, seine Steuerelemente an vollständig benutzerdefinierte Schnittstellen zu binden. wie z.B:
 * [Zoom and Pan](http://openseadragon.github.io/examples/ui-zoom-and-pan/)
@@ -94,7 +94,7 @@ OpenLayer können nicht nur für Karten/Maps, sondern auch für statik Bilder ve
 
 * Hier ist ein Beispiel : https://openlayers.org/en/latest/examples/static-image.html
 
-## easyzoom
+## EasyZoom
 ![easyzoom-logo](https://user-images.githubusercontent.com/15965492/65391403-18452500-dd69-11e9-82f2-837f958ce132.png)
 
 EasyZoom ist ein öffentlicher Dienst für Leute, die hochauflösende Bilder hosten und teilen möchten.
