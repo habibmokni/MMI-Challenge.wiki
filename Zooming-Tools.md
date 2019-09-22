@@ -49,9 +49,13 @@ Link : http://openseadragon.github.io/
 Deep Zoom ist eine Open-Source-Technologie, die von Microsoft bereitgestellt wird und Teil von Silverlight ist, mit der Benutzer ein großes Bild mit hoher Auflösung oder eine große Sammlung von Bildern schwenken und vergrößern können.
 Deep Zoom Composer Nehmen Sie Ihr Bild und geben Sie Ihnen die Bildpyramide.
 Es reduziert die für das erstmalige Laden erforderliche Zeit, indem nur der angezeigte Bereich und / oder nur die Auflösung heruntergeladen werden, in der er angezeigt wird. Nachfolgende Regionen werden heruntergeladen, während der Benutzer darauf schwenkt (oder hinein zoomt).
-
+1. Laden Sie das Bild in DZ hoch
 <img width="506" alt="1" src="https://user-images.githubusercontent.com/15965492/65390765-fa27f680-dd61-11e9-82a8-639123421df4.PNG">
+
+2. Exportieren Sie das Bild als gewünschten Ausgabetyp
 <img width="369" alt="2" src="https://user-images.githubusercontent.com/15965492/65390767-fb592380-dd61-11e9-98e9-650e55152452.PNG">
+
+3. Das Bild wird in verschiedene Dateien aufgeteilt, um mehrere kleinere Bilder zu erstellen
 <img width="488" alt="3" src="https://user-images.githubusercontent.com/15965492/65390800-0744e580-dd62-11e9-8f7b-f560b67213e0.PNG">
 
 * Hier ist ein Beispiel : 
