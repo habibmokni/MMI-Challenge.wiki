@@ -58,6 +58,11 @@ Es reduziert die für das erstmalige Laden erforderliche Zeit, indem nur der ang
 3. Das Bild wird in verschiedene Dateien aufgeteilt, um mehrere kleinere Bilder zu erstellen
 <img width="488" alt="3" src="https://user-images.githubusercontent.com/15965492/65390800-0744e580-dd62-11e9-8f7b-f560b67213e0.PNG">
 
+
+<img width="953" alt="4" src="https://user-images.githubusercontent.com/15965492/65390897-fba5ee80-dd62-11e9-8b11-3e0541ddae8c.PNG">
+
+
+
 * Hier ist ein Beispiel : 
 https://habibmokni.github.io/MMI-Challenge/menu/1.html
 * Download Link : 
