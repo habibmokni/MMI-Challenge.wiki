@@ -69,8 +69,47 @@ Es reduziert die für das erstmalige Laden erforderliche Zeit, indem nur der ang
 
 ## Vue Croppa
 Croppa ist ein einfacher und benutzerfreundlicher Bildbeschneider, der auch Zoom-Funktionen bietet. 
+### Zooming-Features :
+* Zooming control
+* Drag & Drop Pictures
+* Speed
+* Maximum-Minimum zoom
+* No Limit zooming
 
 * Hier ist ein Beispiel : http://127.0.0.1:5500/menu/3.html
 * Git-Repo-Link : https://github.com/zhanziyang/vue-croppa
+
+
 ## Openlayers
+
+OpenLayers erleichtert das Einfügen einer dynamischen Karte in jede Webseite. Es kann Kartenkacheln, Vektordaten und Markierungen anzeigen, die aus einer beliebigen Quelle geladen wurden. OpenLayers wurde entwickelt, um die Nutzung von Geoinformationen aller Art zu fördern. Es ist völlig kostenlos, Open Source JavaScript.
+OpenLayer können nicht nur für Karten/Maps, sondern auch für statik Bilder verwendet werden.
+
+### Features: 
+* Tiled Layers :
+* Vector Layers: 
+* Cutting Edge, Fast & Mobile Ready: 
+* Easy to Customize and Extend:
+
+* Hier ist ein Beispiel : https://openlayers.org/en/latest/examples/static-image.html
+
 ## easyzoom
+
+EasyZoom ist ein öffentlicher Dienst für Leute, die hochauflösende Bilder hosten und teilen möchten.
+Es unterstützt sowohl gelegentliche Dateiformate (jpg, tif, png, pdf, psd) als auch spezifische Mikroskopformate (svs, ndpi, scn, ...).
+Benutzer können problemlos große Dateien wie z. B. 2 GB mit einer Auflösung von 200.000 x 200.000 hochladen und diese dann in einem Browser anzeigen. Außerdem gibt es viele zusätzliche Funktionen wie das Hinzufügen von Anmerkungen, Kommentieren und Einbetten in externe Websites. Wir glauben, dass dieses Produkt vielen Fachleuten helfen kann, ihre riesigen Bilder im Internet zu teilen und mit anderen Menschen in ihren Interessengebieten zusammenzuarbeiten, sei es als Objektträger, Astronomiebilder oder einfach nur als großes Fotopanorama.
+
+### Features : 
+* Zooming: Hochauflösende Bilder herunterladen und einfach im Browser betrachten. EasyZoom unterstützt viele verschiedene Formate: JPG, NDPI, SCN, SVS, VMS, VMU, MRXS... 
+Auch Designer können ihre Projekte in den folgenden Formaten herunterladen: PSD, PDF, PNG, PNG, TIFF. 
+* Annotations: Gigapixel-Bilder Kommentieren, um ihnen eine neue Perspektive hinzuzufügen. es ist möglich Text, Bilder, Links oder Videos in Anmerkungen einzufügen.
+* Advanced sharing: Mit dem iFrame EasyZoom ist es möglich, Bilder auf jeder Website zu teilen und einzufügen. 
+* Catalog : Catalogen erstellen nach Kategorien wie Kunst, Astronomie, Fotografie, Medizin, Mikroskopie, Grafikdesign...
+* Watermarking : Schutz des Originalinhalts durch Anbringen eines Wasserzeichens auf allen Ebenen Ihrer Bilder.
+
+<img width="490" alt="11" src="https://user-images.githubusercontent.com/15965492/65391330-424a1780-dd68-11e9-92b3-a0d8a42d64a4.PNG">
+
+> Easyzoom hat mehrere ausgezeichnete Funktionen, aber leider ist es nicht kostenfrei.
+
+<img width="503" alt="12" src="https://user-images.githubusercontent.com/15965492/65391331-424a1780-dd68-11e9-953e-fe462f870ac4.PNG">
+
