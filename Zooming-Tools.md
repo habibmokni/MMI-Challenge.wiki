@@ -62,12 +62,15 @@ Es reduziert die für das erstmalige Laden erforderliche Zeit, indem nur der ang
 
 <img width="953" alt="4" src="https://user-images.githubusercontent.com/15965492/65390897-fba5ee80-dd62-11e9-8b11-3e0541ddae8c.PNG">
 
+----
 
+* Hier ist ein Beispiel : https://habibmokni.github.io/MMI-Challenge/menu/1.html
+* Download Link : https://www.microsoft.com/en-us/download/details.aspx?id=24819de
 
-* Hier ist ein Beispiel : 
-https://habibmokni.github.io/MMI-Challenge/menu/1.html
-* Download Link : 
-https://www.microsoft.com/en-us/download/details.aspx?id=24819de
-## Croppa zoom slider
+## Vue Croppa
+Croppa ist ein einfacher und benutzerfreundlicher Bildbeschneider, der auch Zoom-Funktionen bietet. 
+
+* Hier ist ein Beispiel : http://127.0.0.1:5500/menu/3.html
+* Git-Repo-Link : https://github.com/zhanziyang/vue-croppa
 ## Openlayers
 ## easyzoom
