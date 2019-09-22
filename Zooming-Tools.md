@@ -81,6 +81,7 @@ Croppa ist ein einfacher und benutzerfreundlicher Bildbeschneider, der auch Zoom
 
 
 ## Openlayers
+![OpenLayers-370x206](https://user-images.githubusercontent.com/15965492/65391382-cd2b1200-dd68-11e9-8c16-d7daf1526c59.png)
 
 OpenLayers erleichtert das Einfügen einer dynamischen Karte in jede Webseite. Es kann Kartenkacheln, Vektordaten und Markierungen anzeigen, die aus einer beliebigen Quelle geladen wurden. OpenLayers wurde entwickelt, um die Nutzung von Geoinformationen aller Art zu fördern. Es ist völlig kostenlos, Open Source JavaScript.
 OpenLayer können nicht nur für Karten/Maps, sondern auch für statik Bilder verwendet werden.
@@ -94,6 +95,7 @@ OpenLayer können nicht nur für Karten/Maps, sondern auch für statik Bilder ve
 * Hier ist ein Beispiel : https://openlayers.org/en/latest/examples/static-image.html
 
 ## easyzoom
+![easyzoom-logo](https://user-images.githubusercontent.com/15965492/65391403-18452500-dd69-11e9-82f2-837f958ce132.png)
 
 EasyZoom ist ein öffentlicher Dienst für Leute, die hochauflösende Bilder hosten und teilen möchten.
 Es unterstützt sowohl gelegentliche Dateiformate (jpg, tif, png, pdf, psd) als auch spezifische Mikroskopformate (svs, ndpi, scn, ...).
