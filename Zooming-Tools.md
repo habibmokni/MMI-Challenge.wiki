@@ -42,10 +42,22 @@ Es kommt sehr häufig vor, dass Gruppen verwandter Bilder so dargestellt werden 
 * [Full Multi-Image](http://openseadragon.github.io/examples/multi-image/)
 
 Link : http://openseadragon.github.io/
-## Deep Zoom Composer
-Deep Zoom Composer ist eine kostenlose Software von Microsoft, mit der Sie hochauflösende Fotos und andere große Bilder auf einer Webseite platzieren können, ohne ihre Größe zu verändern.
-Deep Zoom Composer Nehmen Sie Ihr Bild und geben Sie Ihnen die Bildpyramide.
 
+
+
+## Deep Zoom Composer
+Deep Zoom ist eine Open-Source-Technologie, die von Microsoft bereitgestellt wird und Teil von Silverlight ist, mit der Benutzer ein großes Bild mit hoher Auflösung oder eine große Sammlung von Bildern schwenken und vergrößern können.
+Deep Zoom Composer Nehmen Sie Ihr Bild und geben Sie Ihnen die Bildpyramide.
+Es reduziert die für das erstmalige Laden erforderliche Zeit, indem nur der angezeigte Bereich und / oder nur die Auflösung heruntergeladen werden, in der er angezeigt wird. Nachfolgende Regionen werden heruntergeladen, während der Benutzer darauf schwenkt (oder hinein zoomt).
+
+<img width="506" alt="1" src="https://user-images.githubusercontent.com/15965492/65390765-fa27f680-dd61-11e9-82a8-639123421df4.PNG">
+<img width="369" alt="2" src="https://user-images.githubusercontent.com/15965492/65390767-fb592380-dd61-11e9-98e9-650e55152452.PNG">
+<img width="488" alt="3" src="https://user-images.githubusercontent.com/15965492/65390800-0744e580-dd62-11e9-8f7b-f560b67213e0.PNG">
+
+* Hier ist ein Beispiel : 
+https://habibmokni.github.io/MMI-Challenge/menu/1.html
+* Download Link : 
+https://www.microsoft.com/en-us/download/details.aspx?id=24819de
 ## Croppa zoom slider
 ## Openlayers
 ## easyzoom
